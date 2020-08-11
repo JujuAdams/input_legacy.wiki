@@ -1,0 +1,61 @@
+### [System](Functions-(System))
+
+- [`__input_config()`](Functions-(System)#__input_config)
+- [`input_tick()`](Functions-(System)#input_tick)
+- [`input_async_system_event()`](Functions-(System)#input_async_system_event)
+
+### [Players](Functions-(Players))
+
+- [`input_player_source_set(source, [playerIndex])`](Functions-(Players)#input_player_source_setsource-playerindex)
+- [`input_player_source_get([playerIndex])`](Functions-(Players)#input_player_source_getplayerindex)
+- [`input_player_gamepad_set(gamepad, [playerIndex])`](Functions-(Players)#input_player_gamepad_setgamepad-playerindex)
+- [`input_player_gamepad_get([playerIndex])`](Functions-(Players)#input_player_gamepad_getplayerindex)
+- [`input_player_connected([playerIndex])`](Functions-(Players)#input_player_connectedplayerindex)
+- [`input_players_connected()`](Functions-(Players)#input_players_connected)
+
+### [Default Bindings](Functions-(Default-Bindings))
+
+- [`input_default_key(key, verb, [alternate])`](Functions-(Default-Bindings)#input_default_keykey-verb-alternate)
+- [`input_default_gamepad_button(button, verb, [alternate])`](Functions-(Default-Bindings)#input_default_gamepad_buttonbutton-verb-alternate)
+- [`input_default_gamepad_axis(axis, negative, verb, [alternate])`](Functions-(Default-Bindings)#input_default_gamepad_axisaxis-negative-verb-alternate)
+- [`input_default_mouse_button(button, verb, [alternate])`](Functions-(Default-Bindings)#input_default_mouse_buttonbutton-verb-alternate)
+- [`input_default_mouse_wheel_up(verb, [alternate])`](Functions-(Default-Bindings)#input_default_mouse_wheel_upverb-alternate)
+- [`input_default_mouse_wheel_down(verb, [alternate])`](Functions-(Default-Bindings)#input_default_mouse_wheel_downverb-alternate)
+
+### [Checkers](Functions-(Checkers))
+
+- [`input_check(verb, [playerIndex], [bufferDuration])`](Functions-(Checkers)#input_checkverb-playerindex-bufferduration)
+- [`input_check_press(verb, [playerIndex], [bufferDuration])`](Functions-(Checkers)#input_check_pressverb-playerindex-bufferduration)
+- [`input_check_release(verb, [playerIndex], [bufferDuration])`](Functions-(Checkers)#input_check_releaseverb-playerindex-bufferduration)
+- [`input_value(verb, [playerIndex])`](Functions-(Checkers)#input_valueverb-playerindex)
+- [`input_is_analogue(verb, [playerIndex])`](Functions-(Checkers)#input_is_analogueverb-playerindex)
+
+### [Binding Management](Functions-(Binding-Management))
+
+- [`input_rebind_tick(verb, [playerIndex], [alternate])`](Functions-(Binding-Management)#input_rebind_tickverb-playerindex-alternate)
+- [`input_rebind_undo()`](Functions-(Binding-Management)#input_rebind_undo)
+- [`input_binding_get(verb, [source], [playerIndex], [alternate])`](Functions-(Binding-Management)#input_binding_getverb-source-playerindex-alternate)
+- [`input_bindings_reset([source], [playerIndex])`](Functions-(Binding-Management)#input_bindings_resetsource-playerindex)
+- [`input_bindings_write(pretty, [playerIndex])`](Functions-(Binding-Management)#input_bindings_writepretty-playerindex)
+- [`input_bindings_read(string, [playerIndex])`](Functions-(Binding-Management)#input_bindings_readstring-playerindex)
+- [`input_bindings_copy(source, destination)`](Functions-(Binding-Management)#input_bindings_copysource-destination)
+
+### [Source Assignment](Functions-(Source-Assignment))
+
+- [`input_assignment_tick(minPlayers, maxPlayers, leaveVerb)`](Functions-(Source-Assignment)#input_assignment_tickminplayers-maxplayers-leaveverb)
+- [`input_hotswap_tick([playerIndex])`](https://github.com/JujuAdams/input3/wiki/Functions-(Source-Assignment)#input_hotswap_tickplayerindex)
+
+### [Cursor](Functions-(Cursor))
+
+- [`input_cursor_verbs(verbUp, verbDown, verbLeft, verbRight, speed)`](Functions-(Cursor)#input_cursor_verbsverbup-verbdown-verbleft-verbright-speed)
+- [`input_cursor_move(targetX, targetY, [maxDistance], [playerIndex])`](Functions-(Cursor)#input_cursor_movetargetx-targety-maxspeed-playerindex)
+- [`input_cursor_limit_box(left, top, right, bottom, [playerIndex])`](Functions-(Cursor)#input_cursor_limit_boxleft-top-right-bottom-playerindex)
+- [`input_cursor_limit_circle(centreX, centreY, radius, [playerIndex])`](Functions-(Cursor)#input_cursor_limit_circlecentrex-centrey-radius-playerindex)
+- [`input_cursor_x([playerIndex])`](Functions-(Cursor)#input_cursor_xplayerindex)
+- [`input_cursor_y([playerIndex])`](Functions-(Cursor)#input_cursor_yplayerindex)
+
+### [Other](Functions-(Other))
+
+- [`input_axis_threshold_set(axis, min, max, [playerIndex])`](Functions-(Other)#input_axis_threshold_setaxis-min-max-playerindex)
+- [`input_axis_threshold_get(axis, [playerIndex])`](Functions-(Other)#input_axis_threshold_getaxis-playerindex)
+- [`input_consume(verb, [playerIndex])`](Functions-(Other)#input_consumeverb-playerindex)

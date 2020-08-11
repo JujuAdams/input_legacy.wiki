@@ -1,0 +1,47 @@
+### `__input_config()`
+
+*Returns:* N/A (`undefined`)
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
+
+This script holds a number of macros that customise the behaviour of Input. `__input_config()` never needs to be directly called in code, but the script and the macros it contains must be present in a project for Input to work.
+
+**You should edit this script to customise Input for your own purposes.**
+
+|Name                         |Typical Value|Purpose                                         |
+|-----------------------------|-------------|------------------------------------------------|
+|`INPUT_MAX_PLAYERS`          |`4`          |Maximum number of players that the game supports|
+|`INPUT_DEFAULT_MIN_THRESHOLD`|`0.3`        |Default minimum threshold for gamepad axes      |
+|`INPUT_DEFAULT_MAX_THRESHOLD`|`1.0`        |Default maximum threshold for gamepad axes      |
+|`INPUT_BUFFERED_REALTIME`    |`false`      |Set to `true` to use milliseconds instead of frames for [`input_check_*()`](Functions-(Checker)) functions|
+|`INPUT_HOTSWAP_DELAY`        |`200`        |Number of milliseconds between source swaps when using [`input_hotswap_tick()`](Functions-(Source-Assignment)#input_hotswap_tickplayerindex). This should be longer than a single frame (>17 ms)|
+
+&nbsp;
+
+&nbsp;
+
+### `input_tick()`
+
+*Returns:* N/A (`undefined`)
+
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
+
+Must be called **once every frame** in the [Begin Step](https://manual.yoyogames.com/#t=The_Asset_Editors%2FObject_Properties%2FObject_Events.htm) event (typically in a persistent instance).
+
+&nbsp;
+
+&nbsp;
+
+### `input_async_system_event()`
+
+*Returns:* Boolean, if any player devices have been newly disconnected this frame
+
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
+
+Must be called **every frame** in the [Async System](https://docs.yoyogames.com/source/dadiospice/001_advanced%20use/more%20about%20async%20events/system%20event.html) event (typically in a persistent instance).

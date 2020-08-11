@@ -1,0 +1,32 @@
+`__input_config()`
+
+**Returns:** N/A (`0`)
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
+
+This script holds a number of macros that customise the behaviour of Input. `__input_config()` never needs to be directly called in code, but the script and the macros it contains must be present in a project for Input to work.
+
+**You should edit this script to customise Input for your own purposes.**
+
+&nbsp;
+
+```GML
+#macro INPUT_MAX_PLAYERS  4
+
+#macro INPUT_DEFAULT_MIN_THRESHOLD  0.3
+#macro INPUT_DEFAULT_MAX_THRESHOLD  1.0
+
+#macro INPUT_BINDINGS_PER_GAMEPAD_TYPE  false
+
+#macro INPUT_BUFFERED_REALTIME  false  //Set to <true> to use milliseconds instead
+                                       //of frames for input_check_*() functions
+
+//Source constants
+#macro INPUT_DISCONNECTED        0
+#macro INPUT_KEYBOARD            1
+#macro INPUT_MOUSE               2
+#macro INPUT_KEYBOARD_AND_MOUSE  3
+#macro INPUT_GAMEPAD             4
+```
